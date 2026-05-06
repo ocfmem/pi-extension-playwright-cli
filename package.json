@@ -1,0 +1,13 @@
+{
+  "name": "pi-playwright-cli-browser",
+  "private": true,
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "dependencies": {
+    "typebox": "^1.1.37"
+  }
+}
